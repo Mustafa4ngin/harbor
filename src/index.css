@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Figtree", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Newsreader", ui-serif, Georgia, serif;
+
+  --color-sand: #f4f1ea;
+  --color-sand-2: #ebe6db;
+  --color-sand-3: #ddd6c8;
+  --color-ink: #1a1f24;
+  --color-mute: #667078;
+  --color-line: #d5cfc3;
+  --color-tide: #2c5f6e;
+  --color-tide-deep: #1e4652;
+  --color-rust: #b85a3a;
+  --color-foam: #7aa3ad;
+  --color-clay: #c17a3a;
+}
+
+html.dark {
+  --color-sand: #12171b;
+  --color-sand-2: #1a2026;
+  --color-sand-3: #262e36;
+  --color-ink: #ece6db;
+  --color-mute: #9aa6ae;
+  --color-line: #323b44;
+  --color-tide: #7eb0bc;
+  --color-tide-deep: #a4c9d1;
+  --color-rust: #e08a68;
+  --color-foam: #8fb8c0;
+  --color-clay: #d4a05c;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--color-sand);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
+
+#root {
+  min-height: 100dvh;
+}
+
+::selection {
+  background: color-mix(in oklab, var(--color-tide) 28%, transparent);
+}
+
+input,
+textarea,
+select,
+button {
+  font: inherit;
+}
+
+@media print {
+  body {
+    background: white;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-sheet {
+    box-shadow: none !important;
+    border: none !important;
+    margin: 0 !important;
+    width: 100% !important;
+    max-width: none !important;
+  }
+}
