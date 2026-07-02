@@ -7,7 +7,7 @@ export function ActivityList({ items, limit }: { items: Activity[]; limit?: numb
   const rows = limit ? items.slice(0, limit) : items;
 
   if (rows.length === 0) {
-    return <Empty title="Quiet so far" body="New clients, invoices and notes show up here." />;
+    return <Empty title="Quiet so far" body="Clients, invoices and notes land here as you work." />;
   }
 
   return (
