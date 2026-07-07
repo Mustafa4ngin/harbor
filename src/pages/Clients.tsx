@@ -67,7 +67,7 @@ export function Clients() {
           type="button"
           onClick={() => setPinnedOnly((v) => !v)}
           className={`h-9 rounded-md border px-3 text-sm ${
-            pinnedOnly ? "border-tide bg-tide/10 text-tide-deep dark:text-tide" : "border-line text-mute"
+            pinnedOnly ? "border-tide bg-tide/15 text-tide-deep dark:text-tide" : "border-line text-mute"
           }`}
         >
           Pinned
@@ -90,7 +90,7 @@ export function Clients() {
           body={
             clients.length === 0
               ? "Add the people you actually work with."
-              : "Try another name or clear the filter."
+              : "Try another name, or clear the filter."
           }
           action={
             clients.length === 0 ? (
