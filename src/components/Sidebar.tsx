@@ -17,7 +17,7 @@ export function Sidebar({ onNavigate }: { onNavigate?: () => void }) {
   const profile = useDesk((s) => s.profile);
 
   return (
-    <aside className="flex h-full flex-col border-r border-line bg-sand-2 px-3 py-5">
+    <aside className="flex h-full flex-col border-r border-line bg-sand-2 px-3 py-6">
       <div className="px-2">
         <p className="font-serif text-2xl leading-none">{profile.studio}</p>
         <p className="mt-1 text-xs text-mute">{profile.name}</p>

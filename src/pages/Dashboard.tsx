@@ -31,7 +31,7 @@ export function Dashboard() {
           <Link
             key={stat.label}
             to={stat.to}
-            className="rounded-xl border border-line bg-sand-2/50 px-4 py-4 hover:border-tide/40"
+            className="rounded-xl border border-line bg-sand-2/40 px-4 py-4 hover:border-tide/40"
           >
             <p className="text-xs uppercase tracking-wide text-mute">{stat.label}</p>
             <p className="mt-2 font-serif text-3xl">{stat.value}</p>
