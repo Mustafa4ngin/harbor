@@ -49,7 +49,7 @@ export function Invoices() {
     <div>
       <PageHeader
         title="Invoices"
-        subtitle={`${store.invoices.filter((i) => i.status === "sent").length} waiting`}
+        subtitle={`${store.invoices.filter((i) => i.status === "sent").length} still out`}
         actions={
           <Button onClick={() => setOpen(true)}>
             <Plus size={16} />
