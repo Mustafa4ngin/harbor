@@ -64,9 +64,11 @@ export type Activity = {
   link: string | null;
 };
 
+export type CurrencyCode = "USD" | "EUR" | "GBP" | "SEK" | string;
+
 export type Profile = {
   name: string;
   studio: string;
   email: string;
-  currency: string;
+  currency: CurrencyCode;
 };
