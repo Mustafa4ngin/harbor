@@ -27,4 +27,4 @@ First Playwright run: `pnpm exec playwright install chromium`
 
 Data lives under `harbor-desk` in localStorage. Clearing site data wipes the workspace. Nothing is sent anywhere.
 
-Invoice preview prints from the browser. There is no PDF export.
+Invoice preview prints from the browser. There is no PDF export, the print dialog is enough.
