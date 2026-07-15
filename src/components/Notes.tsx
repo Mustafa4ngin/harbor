@@ -32,7 +32,7 @@ export function Notes({
         <Textarea
           value={body}
           onChange={(e) => setBody(e.target.value)}
-          placeholder="Something to remember"
+          placeholder="Something to remember later"
           rows={3}
         />
         <div className="mt-2 flex justify-end">
